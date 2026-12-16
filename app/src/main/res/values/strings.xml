@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">NOESIS</string>
+    <string name="gatekeeper_service_description">NOESIS: локальный контроль фокуса и защита от отвлекающих приложений. Все данные хранятся только на устройстве.</string>
+</resources>

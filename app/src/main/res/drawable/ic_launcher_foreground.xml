@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Left vertical pillar -->
+    <path
+        android:fillColor="#F8FAFC"
+        android:pathData="M35,33 L43.5,33 L43.5,75 L35,75 Z" />
+    <!-- Right vertical pillar -->
+    <path
+        android:fillColor="#F8FAFC"
+        android:pathData="M64.5,33 L73,33 L73,75 L64.5,75 Z" />
+    <!-- Precision sapphire diagonal -->
+    <path
+        android:fillColor="#3B82F6"
+        android:pathData="M35,33 L44.5,33 L73,75 L63.5,75 Z" />
+    <!-- Top-right architectural sky-cyan bevel -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M64.5,33 L73,33 L73,41.5 L64.5,41.5 Z" />
+</vector>

@@ -1,0 +1,34 @@
+# Built application files
+*.apk
+*.aar
+*.ap_
+*.aab
+*.dex
+
+# Local configuration (contains machine-specific paths / usernames)
+local.properties
+keystore.properties
+*.keystore
+*.jks
+
+# Gradle & Build outputs
+.gradle/
+build/
+app/build/
+.kotlin/
+.cxx/
+captures/
+
+# IDE & OS metadata
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+
+# Local assistant tooling, design scratchpads & personal backups
+.agents/
+design-system/
+NOESIS_FULL_PROJECT_HANDOFF.txt
+noesis_backup*.txt
